@@ -7,6 +7,8 @@ import { LogOut, ChevronDown, ChevronRight, X } from "lucide-react";
 import { MenuItem, RailIcon, UserPermissions, hasPermission } from "./sidebar-types";
 import { railIcons as defaultRailIcons } from "./sidebar-config";
 import { useSidebar } from "../../context/SidebarContext";
+import Image from "next/image";
+import logo from "@repo/assets/logos/logo.png"
 
 const badgeColorClass: Record<string, string> = {
     blue: "bg-blue-600",
@@ -236,9 +238,13 @@ export function Sidebar({ railIcons = defaultRailIcons, permissions }: SidebarPr
                     {/* Expandable menu — swaps to whichever rail icon is active */}
                     <div className="flex-1 flex flex-col py-6 px-4 overflow-y-auto custom-scrollbar">
                         <div className="mb-8 flex items-center justify-between lg:justify-center">
-                            <h2 className="text-2xl font-serif text-white tracking-widest text-center flex-1">
+                            {/* <h2 className="text-2xl font-serif text-white tracking-widest text-center flex-1">
                                 {activeRail?.title ?? "ES SALES"}
-                            </h2>
+                            </h2> */}
+
+                            <div>
+                                <Image src={logo} alt="logo" />
+                            </div>
 
                             {/* Close button — mobile only */}
                             <button

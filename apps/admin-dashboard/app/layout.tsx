@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Alexandria} from "next/font/google";
-import "./globals.css";
+import "@repo/styles/globals.css";
 
 const alexandria = Alexandria({
   variable: "--font-alexandria",
@@ -22,7 +22,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${alexandria.variable} ${alexandria.variable} h-full antialiased`}
+      className={`${alexandria.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
