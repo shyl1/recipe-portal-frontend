@@ -1,18 +1,18 @@
 "use client";
 
 import {
-    flexRender,
-    tableFeatures,
     useTable,
     type ColumnDef,
 } from "@tanstack/react-table";
+import { features } from "./tableConfig";
 
 type TableProps<T extends object> = {
     data: T[];
-    columns: ColumnDef<any, T>[];
+    columns: ColumnDef<typeof features, T>[];
 };
 
-const features = tableFeatures({});
+
+
 
 export function Table<T extends object>({
     data,
